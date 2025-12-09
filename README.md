@@ -1,6 +1,6 @@
 
 ## App Description 
-I created an app that shows bottom sheet once on initial app launch, shows bottom sheet again on second launch and never shows again after the 3 or later launching 
+The app uses persistent launch tracking to control an onboarding bottom sheet. The bottom sheet appears on launch 1 and 2, and is automatically dismissed on all launches from 3 onward.
 
 What I learned:
 - I learned how to create a shared preference manager
